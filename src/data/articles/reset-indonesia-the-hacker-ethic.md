@@ -27,7 +27,9 @@ Tidak bisa dipungkiri, kemajuan teknologi menyumbang banyak manfaat. Namun, kita
 
 Banyak pemerintahan di dunia ramai-ramai mengadopsi AI (_Artificial Intelegence_), namun Jepang dan negara-negara Skandinavia lebih memilih untuk mengkaji ulang dampaknya bagi masyarakat. Sejumlah ahli mengingatkan pentingnya etika dan moral dalam menghadapi hegemoni mesin. Inovasi AI harus berakar pada nilai dan norma-norma sosial: perlindungan privasi, algoritma tanpa bias, dan akuntabilitas.
 
-Bila bicara tentang etika dan teknologi, akan muncul nama-nama seperti Pekka Himanen dan Linus Torvalds. Pada 2001, Himanen menerbitkan buku berjudul _The Hacker Ethic and the Spirit of Information Age_ yang kata pengantarnya ditulis sendiri oleh Linus Torvalds, perintis sistem operasi _Linux_. Istilah _hacker_ (_pengoprek_) lazim digunakan untuk menggambarkan individu yang merancang, menulis, dan membongkar pasang perangkat lunak. Kepada merekalah kita berhutang banyak atas kemajuan teknologi, bukan perusahaan-perusahaan besar seperti _Microsoft_, _IBM_, _Oracle_, atau _Apple_.
+Bila bicara tentang etika dan teknologi, akan muncul nama-nama seperti Pekka Himanen dan Linus Torvalds. Pada 2001, Himanen menerbitkan buku berjudul _The Hacker Ethic and the Spirit of Information Age._ Kata pengantarnya ditulis sendiri oleh Linus Torvalds, perintis sistem operasi _Linux_. 
+
+Istilah _hacker_ (_pengoprek_) lazim digunakan untuk menggambarkan individu yang merancang, menulis, dan membongkar pasang perangkat lunak. Kepada merekalah kita berhutang banyak atas kemajuan teknologi, bukan perusahaan-perusahaan besar seperti _Microsoft_, _IBM_, _Oracle_, atau _Apple_.
 
 Revolusi Internet juga bukan semata-mata jasa _Google_. Berkat ketekunan _pengoprek_ di seluruh dunia, sistem jaringan komputer yang kompleks bisa berjalan dengan baik hingga mampu mempercepat pertukaran informasi dan pengetahuan lintas benua. Ensiklopedia _Britannica_ dan _Americana_ jadi tidak relevan setelah kemunculan _Wikipedia_ yang ditulis oleh relawan dari seluruh dunia.
 
