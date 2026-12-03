@@ -15,7 +15,7 @@ Koperasi idealnya dibangun dari bawah: dari rakyat, oleh rakyat, dan untuk rakya
 
 Meski demikian, selalu ada pengecualian. Koperasi Keling Kumang adalah satu dari sedikit koperasi di Indonesia yang masih berpegang teguh pada prinsip-prinsipnya.
 
-Koperasi Keling Kumang memiliki total aset senilai Rp1,9 triliun. Mereka sudah seperti konglomerasi kecil yang bisnisnya mencakup berbagai sektor seperti konsumsi, jasa, dan produksi. Bahkan hutan seluas 100 hektare berhasil mereka manfaatkan untuk dijadikan kawasan wisata alam Taman Kelempiau. Kelempiau adalah monyet tak berekor khas Kalimatan.
+Koperasi Keling Kumang memiliki total aset senilai Rp1,9 triliun. Mereka sudah seperti konglomerasi kecil yang bisnisnya mencakup berbagai sektor seperti konsumsi, jasa, dan produksi. Bahkan hutan seluas 100 hektare berhasil mereka manfaatkan untuk dijadikan kawasan wisata alam Taman Kelempiau. Kelempiau adalah monyet tak berekor khas Kalimantan.
 
 Koperasi adalah ekonomi berbagi: sebuah bentuk kerja sama anggotanya untuk menolong satu sama lain. Berbeda dengan Gojek atau Grab yang dimiliki segelintir orang, namun mitranya tidak mendapatkan kesejahteraan yang sama.
 
