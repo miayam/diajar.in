@@ -19,9 +19,9 @@ Dalam 20 tahun terakhir, para aktivis lingkungan mengampanyekan sumber energi te
 
 Pada 1865, William Stanley Jevons menulis buku berjudul _The Coal Question_. Dalam bukunya, beliau berpendapat bahwa meningkatnya penggunaan batu bara di era Revolusi Industri disebabkan oleh mesin-mesin yang semakin canggih. Mesin-mesin tersebut lebih murah dan efisien sehingga membuat permintaan pasar meningkat. Alih-alih meningkatkan produksi, mesin-mesin tersebut malah lebih banyak menguras cadangan energi.
 
-Kini, teknologi kita jauh lebih canggih, murah, dan efisien, namun dahaga manusia akan energi masih belum reda. Ambil contoh Amerika Serikat. Porsi pemakaian energi untuk perkakas rumah tangga di Amerika Serikat meningkat 35% dibanding dua dekade terakhir, sementara rumah-rumah baru menguras 20% lebih banyak energi. Tidak mengherankan bila Amerika Serikat tercatat sebagai salah satu penyumbang emisi karbon terbesar di bumi.
+Kini, teknologi kita jauh lebih canggih, murah, dan efisien, namun dahaga manusia akan energi masih belum reda. Ambil contoh Amerika Serikat. Porsi pemakaian energi untuk perkakas rumah tangga di Amerika Serikat meningkat 35% dibanding dua dekade terakhir, sementara rumah-rumah baru menguras 20% lebih banyak energi. Jadi, tidak mengherankan bila Amerika Serikat tercatat sebagai salah satu penyumbang emisi karbon terbesar di bumi.
 
-Bagaimana dengan Indonesia? Konsumsi energi per orang di Indonesia masih tergolong rendah, bahkan salah satu yang terendah di ASEAN. Memang cukup melegakan, namun jangan bangga dulu sebab ada kesenjangan besar antara pemakaian energi di pedesaan dan perkotaan.
+Bagaimana dengan Indonesia? Konsumsi energi per orang di Indonesia masih tergolong rendah, bahkan salah satu yang terendah di ASEAN. Kita patut bersyukur, namun jangan bangga dulu sebab ada kesenjangan besar antara pemakaian energi di pedesaan dan perkotaan.
 
 Di perkotaan, konsumsi bensin dan solar terlampau tinggi meski pendapatan per kapitanya rendah. Pabrik-pabrik sebenarnya mampu memproduksi mobil murah hemat energi, namun konsumsi bensin dan solar justru melambung tinggi. Bagaimana bisa? Jawabannya: semakin murah suatu barang, semakin tinggi daya beli masyarakat. 
 
@@ -29,7 +29,7 @@ Dalam 10 tahun terakhir saja, jumlah mobil pribadi melonjak dari 4 juta menjadi 
 
 Lantas, apakah mengganti bahan bakar fosil dengan sumber energi terbarukan dapat menyelesaikan masalah? Sayangnya, _The Jevons Paradox_ berlaku pada semua jenis energi.
 
-Mari kita telisik mobil listrik. Meski dengan embel-embel ramah lingkungan, mobil listrik ternyata memilik jejak karbon yang sangat tinggi. Untuk membuat baterainya saja, diperlukan nikel dalam jumlah besar. Pengolahan nikel membutuhkan mesin-mesin berukuran raksasa yang hanya bisa beroperasi dengan daya listrik. Listrik tersebut dialirkan melalui pembangkit tenaga uap hasil pembakaran batu bara yang emisi karbonnya sangat tinggi.
+Mari kita telisik mobil listrik. Meski dengan embel-embel ramah lingkungan, mobil listrik ternyata memiliki jejak karbon yang sangat tinggi. Untuk membuat baterainya saja, diperlukan nikel dalam jumlah besar. Pengolahan nikel membutuhkan mesin-mesin berukuran raksasa yang hanya bisa beroperasi dengan daya listrik. Listrik tersebut dialirkan melalui pembangkit tenaga uap hasil pembakaran batu bara yang emisi karbonnya sangat tinggi.
 
 Itu baru baterainya. Belum lagi komponen dan suku cadang lain yang proses manufakturnya sama-sama tidak ramah lingkungan dan boros energi.
 
