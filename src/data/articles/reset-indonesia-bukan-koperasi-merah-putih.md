@@ -37,6 +37,6 @@ _Credit Union_ adalah perkumpulan orang-orang yang saling percaya. _Credit_ bera
 
 Dalam _Credit Union_, pendidikan keuangan adalah kewajiban. Anggota dengan literasi keuangan yang baik adalah fondasi koperasi yang sehat.
 
-Koperasi tidak melulu tentang bisnis. Lembaga ini dikelola dengan mengedepankan nilai demokrasi, sukarela, otonomi, kelestarian lingkungan, dan solidaritas antar anggota.
+Koperasi tidak melulu tentang bisnis. Lembaga ini dikelola dengan mengedepankan nilai demokrasi, sukarela, otonomi, kelestarian lingkungan, dan solidaritas antaranggota.
 
 Koperasi Keling Kumang memperlihatkan bahwa jika prinsip-prinsip koperasi dijalankan dengan baik, koperasi akan mampu menangani usaha skala besar sehingga bisa bersaing dengan koperasi-koperasi di negara lain. Yang pasti bukan seperti Koperasi Merah Putih.
