@@ -45,7 +45,7 @@ Himanen menyebut komunitas _open source_ berkontribusi membebaskan manusia dari 
 
 Dengan memahami _hacker ethic_ (etika pengoprek), kita bisa membayangkan kemajuan teknologi yang selaras dengan nilai-nilai luhur kemanusiaan. Coba bayangkan jika aplikasi Grab dan Gojek dibuat _open source_? Paguyuban ojek pangkalan bisa mengelola sistem secara swadaya dan menentukan harga jasa sesuai permintaan pasar. Tidak akan ada lagi potongan biaya aplikasi yang mencekik.
 
-Di beberapa kota, aplikasi berbasis _open source_ dipakai sebagai sarana keterbukaan pemerintah dalam pembuatan kebijakan.
+Di beberapa kota dunia, aplikasi berbasis _open source_ dipakai sebagai sarana keterbukaan pemerintah dalam pembuatan kebijakan.
 
 Di Barcelona, platform digital _Decidim_ dimanfaatkan untuk meningkatkan partisipasi warga dalam perencanaan kota.
 
