@@ -5,7 +5,7 @@ publishDate: 2026-12-12T06:00:00
 author: admin
 tags:
   - gagasan
-thread: belajar-cara-belajar
+thread: reset-indonesia
 draft: false
 ---
 
