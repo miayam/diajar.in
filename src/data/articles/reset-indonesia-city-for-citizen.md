@@ -25,7 +25,9 @@ Bayangkan, bagaimana bisa tagihan air di perkampungan bisa lebih mahal dari komp
 
 Selama 25 tahun, sejak tahun 1997, pengelolaan air dikuasai oleh swasta. Karena sejak awal orientasinya adalah bisnis, infrastruktur air diprioritaskan kepada mereka yang mampu membayar. Baru pada 2017, Mahkamah Agung memutuskan pemerintah harus mengambil alih layanan air sepenuhnya dari swasta.
 
-Ketimpangan ekonomi dan sosial di Jakarta melengkapi berbagai permasalahan lain seperti kemacetan, kepadatan penduduk, dan polusi udara. Andre Vltchek, jurnalis Amerika Serikat keturunan Rusia, menyebut Jakarta sebagai kota paling suram di bumi—bahkan fasis secara paripurna. Beliau yang pernah tinggal di Jakarta menganggap kota ini sangat tidak ramah, terutama bagi mereka yang miskin dan kurang mampu.
+Ketimpangan ekonomi dan sosial di Jakarta melengkapi berbagai permasalahan lain seperti kemacetan, kepadatan penduduk, dan polusi udara.
+
+Andre Vltchek, jurnalis Amerika Serikat keturunan Rusia, menyebut Jakarta sebagai kota paling suram di bumi—bahkan fasis secara paripurna. Beliau yang pernah tinggal di Jakarta menganggap kota ini sangat tidak ramah, terutama bagi mereka yang miskin dan kurang mampu.
 
 _"Jakarta kehilangan semua hal yang bersifat publik. Banyak hal dijual, dikorupsi, dijarah, dan diprivatisasi. Jakarta adalah kota yang dibangun melawan rakyatnya, tempat sebagian besar warga kehilangan kendali atas masa depan kotanya"_, tutur Vltchek dalam sebuah laporan.
 
