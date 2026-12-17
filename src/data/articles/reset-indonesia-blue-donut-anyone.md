@@ -35,4 +35,4 @@ _Ekonomi Biru_ selaras dengan _Ekonomi Donat_ yang dipopulerkan Kate Raworth, ek
 
 _Ekonomi Donat_ berfokus pada pemerataan.
 
-Seperti donat, lingkaran dalam adalah batasan untuk mencegah manusia terjerumus dalam kemiskinan. Lingkaran luar adalah batasan pemenuhan kebutuhan manusia agar alam tetap terjaga. Apabila manusia diibaratkan sebagai butiran meses, jika jatuh di lingkaran dalam, berarti ia sengsara. Jika jatuh di lingkaran luar, berarti ia tamak. Kehidupan yang ideal berada di adonan donatnya: tidak jatuh ke dalam, tidak meluber ke luar.
+Seperti donat, lingkaran dalam adalah batasan untuk mencegah manusia terjerumus dalam kemiskinan. Lingkaran luar adalah batasan pemenuhan kebutuhan manusia agar alam tetap terjaga. Apabila manusia diibaratkan sebagai butiran meses, jika jatuh di lingkaran dalam, berarti ia sengsara. Jika jatuh di lingkaran luar, berarti ia serakah. Kehidupan yang ideal berada di adonan donatnya: tidak jatuh ke dalam, tidak meluber ke luar.
