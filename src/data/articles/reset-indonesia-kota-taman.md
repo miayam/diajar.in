@@ -37,6 +37,8 @@ Dari Karsten, kita bisa mengambil pelajaran:
 
 Dalam konteks Jakarta dan Surabaya, peraturan tata ruang kota hanya hisapan jempol belaka: area komersial dibangun di sembarang tempat, kawasan kumuh bermunculan di tengah kota, dan kemacetan semakin merajarela akibat sistem transportasi yang buruk.
 
-Daripada memperbaiki sesuatu yang sudah rusak, lebih baik pemerintah fokus menerapkan _Green City_ di kota-kota kecil sebelum terlanjur seperti Jakarta dan Surabaya. Alih-alih meningkatkan kualitas ruang publik, pemerintah malah menjadikan Jakarta dan Surabaya sebagai cetak biru dalam pembangunan kota-kota di Indonesia. Alhasil, penampakan kota-kota di Indonesia terlihat seragam, suram, dan monoton.
+Daripada memperbaiki sesuatu yang sudah rusak, lebih baik pemerintah fokus menerapkan _Green City_ di kota-kota kecil sebelum terlanjur seperti Jakarta dan Surabaya. 
+
+Alih-alih meningkatkan kualitas ruang publik, pemerintah malah menjadikan Jakarta dan Surabaya sebagai cetak biru dalam pembangunan kota-kota di Indonesia. Alhasil, penampakan kota-kota di Indonesia terlihat seragam, suram, dan monoton.
 
 Tata ruang kota tidak bisa dipukul rata di semua daerah. Perencanaan kota adalah usaha menyelaraskan karakter masyarakat dengan ruang hidupnya.
