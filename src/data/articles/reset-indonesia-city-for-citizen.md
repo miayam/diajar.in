@@ -45,7 +45,9 @@ Ketimpangan yang terjadi di kota-kota besar dunia membangun kesadaran global ten
 
 Selama ini, kebijakan tata ruang kota dibuat dari balik meja tanpa partisipasi bermakna dari masyarakat. Pemerintah dan warga harus diberi ruang diskusi untuk menentukan arah pembangunan yang dimulai dari bawah. Inisiatif semacam ini telah berlangsung di Madellin dan São Paulo.
 
-Madellin identik dengan kriminalitas berkat sepak terjang gembong narkoba Pablo Escobar. Kini, kota sangar tersebut telah menjelma menjadi proyek percontohan bagi kota-kota modern dunia. Pemerintah Kota Istanbul membuat studi kasus bertajuk _Cities Deep Dive: Best Practices in Participatory Planning_. Kajian tersebut mengambil contoh kota-kota dunia yang berhasil melibatkan aspirasi rakyat dalam perencanaan dan pembangunan kota. Kota metropolitan diwakili oleh London, Paris, dan Los Angeles. Kota menengah diwakili oleh Seoul, Bristol, dan Toronto. Kota budaya diwakili oleh Athena dan Barcelona. Kota dari negara berkembang diwakili oleh Madellin dan São Paulo.
+Madellin identik dengan kriminalitas berkat sepak terjang gembong narkoba Pablo Escobar. Kini, kota sangar tersebut telah menjelma menjadi proyek percontohan bagi kota-kota modern dunia. 
+
+Pemerintah Kota Istanbul membuat studi kasus bertajuk _Cities Deep Dive: Best Practices in Participatory Planning_. Kajian tersebut mengambil contoh kota-kota dunia yang berhasil melibatkan aspirasi rakyat dalam perencanaan dan pembangunan kota. Kota metropolitan diwakili oleh London, Paris, dan Los Angeles. Kota menengah diwakili oleh Seoul, Bristol, dan Toronto. Kota budaya diwakili oleh Athena dan Barcelona. Kota dari negara berkembang diwakili oleh Madellin dan São Paulo.
 
 Kunci sukses Madellin terletak pada _La Ruta Madellín_—rencana strategis yang disusun lewat musyawarah-mufakat. Perencanaan kota diselengarakan secara demokratis di platform digital _MiMadellín_ di mana warga bisa saling bertukar gagasan dan menjaring ide lewat pemungutan suara. Ide yang paling banyak dipilih akan masuk dalam rancangan kebijakan pemerintah kota.
 
